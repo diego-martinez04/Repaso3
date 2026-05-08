@@ -1,0 +1,12 @@
+C:\Users\win512\Documents\Diego 24535\Repaso3_24535\Repaso3_24535\bin\Debug\Repaso3_24535.exe.config
+C:\Users\win512\Documents\Diego 24535\Repaso3_24535\Repaso3_24535\bin\Debug\Repaso3_24535.exe
+C:\Users\win512\Documents\Diego 24535\Repaso3_24535\Repaso3_24535\bin\Debug\Repaso3_24535.pdb
+C:\Users\win512\Documents\Diego 24535\Repaso3_24535\Repaso3_24535\bin\Debug\Repaso3_24535.xml
+C:\Users\win512\Documents\Diego 24535\Repaso3_24535\Repaso3_24535\obj\Debug\Repaso3_24535.vbprojAssemblyReference.cache
+C:\Users\win512\Documents\Diego 24535\Repaso3_24535\Repaso3_24535\obj\Debug\Repaso3_24535.Form1.resources
+C:\Users\win512\Documents\Diego 24535\Repaso3_24535\Repaso3_24535\obj\Debug\Repaso3_24535.Resources.resources
+C:\Users\win512\Documents\Diego 24535\Repaso3_24535\Repaso3_24535\obj\Debug\Repaso3_24535.vbproj.GenerateResource.cache
+C:\Users\win512\Documents\Diego 24535\Repaso3_24535\Repaso3_24535\obj\Debug\Repaso3_24535.vbproj.CoreCompileInputs.cache
+C:\Users\win512\Documents\Diego 24535\Repaso3_24535\Repaso3_24535\obj\Debug\Repaso3_24535.exe
+C:\Users\win512\Documents\Diego 24535\Repaso3_24535\Repaso3_24535\obj\Debug\Repaso3_24535.xml
+C:\Users\win512\Documents\Diego 24535\Repaso3_24535\Repaso3_24535\obj\Debug\Repaso3_24535.pdb
